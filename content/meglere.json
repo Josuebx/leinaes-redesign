@@ -1,0 +1,96 @@
+{
+  "_kilde": "Hentet fra partners.no (Leinæs & Partners, kontor Larvik/Stavern og ansattsider) og 1881.no, november 2026. Felter merket \"verifiser\": true må bekreftes av kunden før lansering. Portretter: legg bilder i /public/meglere/<slug>.jpg og sett \"bilde\".",
+  "meglere": [
+    {
+      "slug": "thomas-ostmo",
+      "navn": "Thomas A. Østmo",
+      "tittel": "Daglig leder / Eiendomsmegler MNEF / Partner",
+      "telefon": "959 94 044",
+      "epost": null,
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "knut-leinaes",
+      "navn": "Knut H. Leinæs",
+      "tittel": "Partner / Advokat / Eiendomsmegler",
+      "telefon": "920 53 533",
+      "epost": "knut@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "anders-fremmerlid-glaso",
+      "navn": "Anders Fremmerlid Glasø",
+      "tittel": "Eiendomsmegler MNEF / Partner",
+      "telefon": "928 59 958",
+      "epost": "anders@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "cecilie-moe-jensen",
+      "navn": "Cecilie Moe Jensen",
+      "tittel": "Eiendomsmegler / Partner",
+      "telefon": "932 43 767",
+      "epost": "cecilie@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "kristin-sundling",
+      "navn": "Kristin Sundling",
+      "tittel": "Eiendomsmegler MNEF / Partner",
+      "telefon": "959 20 952",
+      "epost": "kristin@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "karoline-aas-ingebretsen",
+      "navn": "Karoline Aas Ingebretsen",
+      "tittel": "Eiendomsmegler MNEF / Fagansvarlig",
+      "telefon": "905 04 396",
+      "epost": "karoline@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "camilla-bjaaland",
+      "navn": "Camilla Bjaaland",
+      "tittel": "Eiendomsmegler MNEF",
+      "telefon": "971 98 769",
+      "epost": "camilla@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "christine-olafsen",
+      "navn": "Christine Olafsen",
+      "tittel": "Eiendomsmeglerfullmektig MNEF",
+      "telefon": "986 81 049",
+      "epost": "christine@leinaes.no",
+      "kontorer": ["larvik", "stavern"],
+      "bilde": null
+    },
+    {
+      "slug": "martin-sundet",
+      "navn": "Martin Sundet",
+      "tittel": "Eiendomsmegler",
+      "telefon": "949 87 529",
+      "epost": "martin@leinaes.no",
+      "kontorer": ["larvik"],
+      "bilde": null
+    },
+    {
+      "slug": "tori-fremmerlid-glaso",
+      "navn": "Tori Fremmerlid Glasø",
+      "tittel": "Eiendomsmegler",
+      "telefon": "975 33 403",
+      "epost": null,
+      "kontorer": ["larvik"],
+      "bilde": null,
+      "verifiser": true
+    }
+  ]
+}

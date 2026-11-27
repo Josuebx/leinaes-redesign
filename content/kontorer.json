@@ -1,0 +1,60 @@
+{
+  "_kilde": "Adresser, telefon og e-post fra partners.no og 1881.no (nov 2026). Åpningstider er ikke publisert på partners.no — bekreft med kunden (\"verifiser\").",
+  "firma": {
+    "navn": "Leinæs & Partners",
+    "juridiskNavn": "Meglerhuset Leinæs AS",
+    "orgnr": "980 407 551",
+    "telefon": "33 13 52 50",
+    "epost": "post@leinaes.no",
+    "postadresse": "Postboks 27, 3251 Larvik",
+    "kjede": "&Partners",
+    "kjedeUrl": "https://partners.no",
+    "slagord": "Verdien av lokalkunnskap"
+  },
+  "kontorer": [
+    {
+      "slug": "larvik",
+      "navn": "Larvik",
+      "gate": "Dr. Holms vei 3",
+      "postnr": "3257",
+      "sted": "Larvik",
+      "telefon": "33 13 52 50",
+      "epost": "post@leinaes.no",
+      "apningstider": [
+        {
+          "dager": "Mandag – fredag",
+          "tid": "08.00 – 16.00"
+        },
+        {
+          "dager": "Lørdag – søndag",
+          "tid": "Etter avtale"
+        }
+      ],
+      "verifiserApningstider": true,
+      "bilde": "houseWhiteWood",
+      "ingress": "Hovedkontoret ligger i Dr. Holms vei 3 i Larvik. Her møter du meglerne som kjenner byen, markedet og prisene — gate for gate."
+    },
+    {
+      "slug": "stavern",
+      "navn": "Stavern",
+      "gate": "Verftsgaten 2",
+      "postnr": "3290",
+      "sted": "Stavern",
+      "telefon": "33 13 52 50",
+      "epost": "post@leinaes.no",
+      "apningstider": [
+        {
+          "dager": "Mandag – fredag",
+          "tid": "08.00 – 16.00"
+        },
+        {
+          "dager": "Lørdag – søndag",
+          "tid": "Etter avtale"
+        }
+      ],
+      "verifiserApningstider": true,
+      "bilde": "coastRocksDusk",
+      "ingress": "Staverns eneste meglerkontor finner du i Verftsgaten 2, i hjertet av Stavern."
+    }
+  ]
+}

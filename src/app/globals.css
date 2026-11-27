@@ -1,26 +1,354 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ─────────────────────────────────────────────
+   Leinæs & Partners — designtokens
+   Mar profundo · Arena · Blanco · Latón
+   ───────────────────────────────────────────── */
+@theme {
+  --color-sea: #0e1a22;
+  --color-sea-2: #15252f;
+  --color-sand: #ede6da;
+  --color-sand-2: #e3dacb;
+  --color-brass: #b08d57;
+  --color-brass-light: #c9a877;
+  --color-brass-ink: #7a5c32; /* latón para texto pequeño sobre arena (WCAG AA) */
+  --color-ink: #0e1a22;
+  --color-mist: #8a969d;
+
+  --font-serif: var(--font-instrument), "Times New Roman", serif;
+  --font-sans: var(--font-inter), system-ui, sans-serif;
+
+  --ease-cine: cubic-bezier(0.22, 1, 0.36, 1);
 }
 
-@theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
-}
-
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  text-rendering: optimizeLegibility;
 }
 
 body {
-  background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  background: var(--color-sand);
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+}
+
+::selection {
+  background: var(--color-brass);
+  color: #fff;
+}
+
+/* Lenis */
+html.lenis,
+html.lenis body {
+  height: auto;
+}
+.lenis.lenis-smooth {
+  scroll-behavior: auto !important;
+}
+.lenis.lenis-smooth [data-lenis-prevent] {
+  overscroll-behavior: contain;
+}
+.lenis.lenis-stopped {
+  overflow: hidden;
+}
+
+/* ── Typografi ─────────────────────────────── */
+@utility label {
+  font-family: var(--font-sans);
+  font-size: 0.6875rem;
+  line-height: 1.4;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+@utility display {
+  font-family: var(--font-serif);
+  font-weight: 400;
+  line-height: 0.95;
+  letter-spacing: 0;
+}
+
+@utility h-xl {
+  font-size: clamp(3.25rem, 9vw, 9.5rem);
+}
+@utility h-lg {
+  font-size: clamp(2.6rem, 6vw, 6rem);
+}
+@utility h-md {
+  font-size: clamp(2rem, 4vw, 3.75rem);
+}
+@utility h-sm {
+  font-size: clamp(1.6rem, 2.4vw, 2.25rem);
+}
+
+/* Degradado oscuro inferior sobre fotos */
+@utility shade-b {
+  background: linear-gradient(
+    to top,
+    rgb(14 26 34 / 0.92) 0%,
+    rgb(14 26 34 / 0.55) 35%,
+    rgb(14 26 34 / 0.1) 70%,
+    rgb(14 26 34 / 0) 100%
+  );
+}
+@utility shade-t {
+  background: linear-gradient(to bottom, rgb(14 26 34 / 0.55), rgb(14 26 34 / 0));
+}
+
+/* ── Animasjonstilstander før JS kjører ─────────
+   html.js settes inline i <head>; uten JS / med redusert bevegelse vises alt. */
+html.js [data-anim="headline"],
+html.js [data-anim="line"] {
+  opacity: 0;
+}
+html.js [data-anim="reveal"] {
+  clip-path: inset(100% 0 0 0);
+}
+@media (prefers-reduced-motion: reduce) {
+  html.js [data-anim="headline"],
+  html.js [data-anim="line"] {
+    opacity: 1 !important;
+  }
+  html.js [data-anim="reveal"] {
+    clip-path: none !important;
+  }
+}
+
+/* ── Lenker: latonstrek som vokser fra midten ── */
+@utility link-brass {
+  position: relative;
+  display: inline-block;
+  &::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    right: 50%;
+    bottom: -0.2em;
+    height: 1px;
+    background: var(--color-brass);
+    transition:
+      left 0.5s var(--ease-cine),
+      right 0.5s var(--ease-cine);
+  }
+  &:hover::after,
+  &:focus-visible::after,
+  &[aria-current="page"]::after {
+    left: 0;
+    right: 0;
+  }
+}
+
+@layer components {
+/* ── Knapper ───────────────────────────────── */
+.btn {
+  --btn-c: #fff;
+  --btn-ink: var(--color-sea);
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1rem 1.6rem;
+  border: 1px solid var(--btn-c);
+  color: var(--btn-c);
+  font-size: 0.6875rem;
+  font-weight: 500;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  isolation: isolate;
+  overflow: hidden;
+  transition: color 0.5s var(--ease-cine);
+  cursor: pointer;
+  white-space: nowrap;
+}
+.btn::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--btn-c);
+  transform: scaleY(0);
+  transform-origin: bottom;
+  transition: transform 0.5s var(--ease-cine);
+  z-index: -1;
+}
+.btn:hover,
+.btn:focus-visible {
+  color: var(--btn-ink);
+}
+.btn:hover::before,
+.btn:focus-visible::before {
+  transform: scaleY(1);
+}
+.btn-arrow {
+  position: relative;
+  display: inline-block;
+  height: 1px;
+  width: 22px;
+  background: currentColor;
+  transition: width 0.5s var(--ease-cine);
+}
+.btn-arrow::after {
+  content: "";
+  position: absolute;
+  right: 0;
+  top: -3px;
+  width: 7px;
+  height: 7px;
+  border-top: 1px solid currentColor;
+  border-right: 1px solid currentColor;
+  transform: rotate(45deg);
+}
+.btn:hover .btn-arrow,
+.btn:focus-visible .btn-arrow {
+  width: 46px; /* +24px */
+}
+/* Latón sobre arena */
+.btn-brass {
+  --btn-c: var(--color-brass);
+  --btn-ink: #fff;
+  color: var(--color-brass-ink);
+}
+.btn-brass::before {
+  background: var(--color-brass);
+}
+/* Mørk på arena */
+.btn-sea {
+  --btn-c: var(--color-sea);
+  --btn-ink: var(--color-sand);
+}
+.btn-solid {
+  background: var(--color-brass);
+  border-color: var(--color-brass);
+  color: var(--color-sea);
+}
+.btn-solid::before {
+  background: #fff;
+}
+.btn-solid:hover {
+  color: var(--color-sea);
+}
+.btn:disabled {
+  opacity: 0.4;
+  pointer-events: none;
+}
+
+/* ── Eiendomskort ──────────────────────────── */
+.pcard-img {
+  transition: transform 1.2s var(--ease-cine);
+}
+.pcard:hover .pcard-img,
+.pcard:focus-visible .pcard-img {
+  transform: scale(1.06);
+}
+.pcard-veil {
+  opacity: 0;
+  transition: opacity 0.7s var(--ease-cine);
+}
+.pcard-data {
+  transform: translateY(105%);
+  transition: transform 0.7s var(--ease-cine);
+}
+.pcard-border {
+  opacity: 0;
+  transition: opacity 0.6s var(--ease-cine);
+}
+.pcard:hover .pcard-veil,
+.pcard:focus-visible .pcard-veil {
+  opacity: 1;
+}
+.pcard:hover .pcard-data,
+.pcard:focus-visible .pcard-data {
+  transform: translateY(0);
+}
+.pcard:hover .pcard-border,
+.pcard:focus-visible .pcard-border {
+  opacity: 1;
+}
+@media (hover: none) {
+  .pcard-veil {
+    opacity: 1;
+  }
+  .pcard-data {
+    transform: none;
+  }
+}
+
+/* ── Skjema ────────────────────────────────── */
+.field {
+  display: block;
+  width: 100%;
+  background: transparent;
+  border: 0;
+  border-bottom: 1px solid rgb(14 26 34 / 0.25);
+  padding: 0.85rem 0;
+  font-size: 1.05rem;
+  color: inherit;
+  border-radius: 0;
+  transition: border-color 0.3s;
+}
+.field:focus {
+  outline: none;
+  border-color: var(--color-brass);
+}
+.field::placeholder {
+  color: rgb(14 26 34 / 0.35);
+}
+.field-dark {
+  border-bottom-color: rgb(255 255 255 / 0.3);
+}
+.field-dark::placeholder {
+  color: rgb(255 255 255 / 0.4);
+}
+
+.choice {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding: 1.1rem 1.25rem;
+  border: 1px solid rgb(14 26 34 / 0.18);
+  cursor: pointer;
+  transition:
+    border-color 0.3s,
+    background 0.3s;
+}
+.choice:hover {
+  border-color: var(--color-brass);
+}
+.choice:has(input:checked) {
+  border-color: var(--color-brass);
+  background: rgb(176 141 87 / 0.08);
+}
+.choice:has(input:focus-visible) {
+  outline: 2px solid var(--color-brass);
+  outline-offset: 2px;
+}
+.choice input {
+  position: absolute;
+  opacity: 0;
+  pointer-events: none;
+}
+
+:focus-visible {
+  outline: 1px solid var(--color-brass);
+  outline-offset: 4px;
+}
+
+}
+
+/* Skjul scrollbar i mobilkarusell */
+.no-scrollbar {
+  scrollbar-width: none;
+}
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+/* Kyst-ikoner */
+.kyst {
+  overflow: visible;
+}
+.kyst * {
+  vector-effect: non-scaling-stroke;
 }
