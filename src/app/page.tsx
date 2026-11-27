@@ -54,7 +54,7 @@ export default function Home() {
           {FAKTA.map((f) => (
             <li key={f.text} className="group pt-10 sm:pr-10" data-kyst-hover>
               <KystIcon name={f.icon} size={56} className="text-brass" />
-              <p className="label mt-8 text-sea/50">{f.label}</p>
+              <p className="label mt-8 text-sea/65">{f.label}</p>
               <p className="mt-3 font-serif text-3xl leading-tight">{f.text}</p>
             </li>
           ))}
@@ -92,7 +92,7 @@ export default function Home() {
             <p className="mt-6 max-w-sm text-white/65">
               Et utvalg av eiendommene vi har for salg i Larvik, Stavern og hytteområdene rundt.
             </p>
-            <p className="label mt-4 text-[9px] text-white/40">Demodata — erstattes med ekte annonser</p>
+            <p className="label mt-4 text-[9px] text-white/60">Demodata — erstattes med ekte annonser</p>
             <div className="mt-10">
               <ButtonLink href="/kjope">Alle eiendommer</ButtonLink>
             </div>

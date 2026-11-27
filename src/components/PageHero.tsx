@@ -44,7 +44,7 @@ export default function PageHero({
         )}
       </div>
       {caption && (
-        <p className="label absolute right-6 top-28 hidden text-[9px] text-white/50 [writing-mode:vertical-rl] sm:right-10 md:block">
+        <p className="label absolute right-6 top-28 hidden text-[9px] text-white/60 [writing-mode:vertical-rl] sm:right-10 md:block">
           {caption}
         </p>
       )}

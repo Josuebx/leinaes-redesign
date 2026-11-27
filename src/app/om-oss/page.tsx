@@ -80,7 +80,7 @@ export default function OmOssPage() {
             {KAPITLER.map((k) => (
               <li key={k.t} className="group border-b border-white/15 py-10 lg:border-b-0 lg:border-r lg:px-8 lg:first:pl-0 lg:last:border-r-0" data-kyst-hover>
                 <KystIcon name={k.icon} size={56} className="text-brass-light" />
-                <p className="label mt-8 text-white/45">{k.label}</p>
+                <p className="label mt-8 text-white/60">{k.label}</p>
                 <h3 className="mt-3 font-serif text-3xl leading-tight">{k.t}</h3>
                 <p className="mt-5 leading-relaxed text-white/65">{k.d}</p>
               </li>
@@ -130,15 +130,15 @@ export default function OmOssPage() {
       <section className="border-t border-sea/10">
         <dl className="mx-auto grid max-w-[1680px] gap-8 px-6 py-16 text-sm sm:grid-cols-3 sm:px-10">
           <div>
-            <dt className="label text-sea/50">Juridisk navn</dt>
+            <dt className="label text-sea/65">Juridisk navn</dt>
             <dd className="mt-2">{firma.juridiskNavn}</dd>
           </div>
           <div>
-            <dt className="label text-sea/50">Org.nr.</dt>
+            <dt className="label text-sea/65">Org.nr.</dt>
             <dd className="mt-2">{firma.orgnr}</dd>
           </div>
           <div>
-            <dt className="label text-sea/50">Kjede</dt>
+            <dt className="label text-sea/65">Kjede</dt>
             <dd className="mt-2">&amp;Partners</dd>
           </div>
         </dl>

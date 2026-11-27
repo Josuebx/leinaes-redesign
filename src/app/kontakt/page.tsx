@@ -29,21 +29,21 @@ export default function KontaktPage() {
         <div className="grid gap-16 lg:grid-cols-3">
           <div data-kyst-hover className="group">
             <KystIcon name="telefon" size={60} className="text-brass" />
-            <p className="label mt-8 text-sea/50">Ring oss</p>
+            <p className="label mt-8 text-sea/65">Ring oss</p>
             <p className="mt-3 font-serif text-4xl">
               <TextLink href={tel(firma.telefon)}>{firma.telefon}</TextLink>
             </p>
           </div>
           <div data-kyst-hover className="group">
             <KystIcon name="bat" size={60} className="text-brass" />
-            <p className="label mt-8 text-sea/50">Skriv til oss</p>
+            <p className="label mt-8 text-sea/65">Skriv til oss</p>
             <p className="mt-3 font-serif text-4xl">
               <TextLink href={`mailto:${firma.epost}`}>{firma.epost}</TextLink>
             </p>
           </div>
           <div data-kyst-hover className="group">
             <KystIcon name="kart" size={60} className="text-brass" />
-            <p className="label mt-8 text-sea/50">Besøk oss</p>
+            <p className="label mt-8 text-sea/65">Besøk oss</p>
             <ul className="mt-3 space-y-3">
               {kontorer.map((k) => (
                 <li key={k.slug}>

@@ -36,8 +36,9 @@ export default function Header() {
       >
         <div className="shade-t pointer-events-none absolute inset-0 -z-10 opacity-60" />
         <div className="mx-auto flex max-w-[1680px] items-center justify-between gap-6 px-6 sm:px-10">
-          <Link href="/" aria-label="Leinæs & Partners — til forsiden" className="shrink-0">
+          <Link href="/" className="shrink-0">
             <Logo />
+            <span className="sr-only"> — til forsiden</span>
           </Link>
 
           <nav aria-label="Hovedmeny" className="hidden xl:block">
@@ -104,7 +105,7 @@ export default function Header() {
               </li>
             ))}
           </ul>
-          <p className="label mt-12 text-white/50">En del av &amp;Partners</p>
+          <p className="label mt-12 text-white/60">En del av &amp;Partners</p>
         </nav>
       </div>
     </>

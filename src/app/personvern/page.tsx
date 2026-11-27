@@ -87,7 +87,7 @@ export default function PersonvernPage() {
                 </div>
               </article>
             ))}
-            <p className="border-t border-sea/15 pt-8 text-sm text-sea/50">Sist oppdatert: november 2026.</p>
+            <p className="border-t border-sea/15 pt-8 text-sm text-sea/65">Sist oppdatert: november 2026.</p>
           </div>
         </div>
       </section>

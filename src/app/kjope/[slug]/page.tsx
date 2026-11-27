@@ -85,7 +85,7 @@ export default async function ListingPage({ params }: Params) {
             ["Soverom", String(l.soverom)],
           ].map(([k, v]) => (
             <div key={k} className="py-8 pr-6">
-              <p className="label text-sea/50">{k}</p>
+              <p className="label text-sea/65">{k}</p>
               <p className="mt-2 font-serif text-3xl sm:text-4xl">{v}</p>
             </div>
           ))}

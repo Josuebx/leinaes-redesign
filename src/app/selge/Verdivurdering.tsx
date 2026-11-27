@@ -203,7 +203,7 @@ export default function Verdivurdering() {
           </p>
           <ol className="hidden gap-5 sm:flex" aria-hidden>
             {STEPS.map((s, i) => (
-              <li key={s} className={`label text-[9.5px] ${i === step ? "text-sea" : i < step ? "text-sea/50" : "text-sea/25"}`}>
+              <li key={s} className={`label text-[9.5px] ${i === step ? "text-sea" : i < step ? "text-sea/65" : "text-sea/25"}`}>
                 {s}
               </li>
             ))}

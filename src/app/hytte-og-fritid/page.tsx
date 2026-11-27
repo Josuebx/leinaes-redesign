@@ -110,7 +110,7 @@ export default function HyttePage() {
             <p className="label text-brass-light">Hytter til salgs nå</p>
             <h2 className="display h-lg mt-6">Ved sjøen</h2>
             <p className="mt-6 max-w-sm text-white/65">Fritidsboliger fra Kjerringvik til Nevlunghavn.</p>
-            <p className="label mt-4 text-[9px] text-white/40">Demodata — erstattes med ekte annonser</p>
+            <p className="label mt-4 text-[9px] text-white/60">Demodata — erstattes med ekte annonser</p>
             <div className="mt-10">
               <ButtonLink href="/kjope?filter=hytte">Alle hytter</ButtonLink>
             </div>

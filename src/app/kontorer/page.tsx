@@ -39,7 +39,7 @@ export default function KontorerPage() {
                   <RevealImage image={k.bilde} alt={`Kontoret i ${k.navn}`} className="aspect-[4/3]" sizes="(min-width:1024px) 50vw, 100vw" />
                   <Lines
                     as="figcaption"
-                    className={`mt-4 text-sm ${idx % 2 ? "text-white/50" : "text-sea/50"}`}
+                    className={`mt-4 text-sm ${idx % 2 ? "text-white/60" : "text-sea/65"}`}
                     delay={0.5}
                     lines={[`Kontor ${k.navn} — ${k.gate}`, "Plassholderbilde — erstattes med foto av kontoret."]}
                   />

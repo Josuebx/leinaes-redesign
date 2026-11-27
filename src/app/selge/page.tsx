@@ -116,7 +116,7 @@ export default function SelgePage() {
               lines={["Fem korte steg, ett minutt.", "Vi tar kontakt for å avtale befaring — helt uforpliktende."]}
             />
             <div className="mt-12 border-t border-sea/15 pt-8 text-sm text-sea/70">
-              <p className="label text-sea/50">Heller ringe?</p>
+              <p className="label text-sea/65">Heller ringe?</p>
               <p className="mt-3 font-serif text-3xl text-sea">
                 <TextLink href={tel(firma.telefon)}>{firma.telefon}</TextLink>
               </p>
